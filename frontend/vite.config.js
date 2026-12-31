@@ -108,6 +108,8 @@ export default defineConfig(() => {
         'prosemirror-transform',
         '@codemirror/view',
         'marked',
+        // the Text Editor field highlights code blocks with it
+        'lowlight',
       ],
     },
     optimizeDeps: {
